@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+:root{
+  --bg:#0b1020; --panel:#131a2a; --text:#e8eefc; --muted:#96a3c2; --accent:#7aa2ff; --accent2:#2dd4bf;
+}
+html,body{height:100%}
+body{
+  margin:0; font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;
+  background:linear-gradient(180deg,#0b1020,#0b1020 40%,#0d1326);
+  color:var(--text); display:flex; flex-direction:column; gap:0;
+}
+header{padding:20px 16px; border-bottom:1px solid #1f2b46}
+h1{margin:0;font-size:20px}
+.subtitle{margin:6px 0 0; color:var(--muted)}
+main{max-width:900px; margin:0 auto; width:100%; padding:16px; flex:1; display:flex; flex-direction:column; gap:12px}
+#chat{
+  background:var(--panel); border:1px solid #1c2742; border-radius:16px; padding:16px;
+  display:flex; flex-direction:column; gap:12px; min-height:360px;
+  overflow:auto;
+}
+.msg{display:flex; gap:10px; align-items:flex-start}
+.msg .bubble{
+  padding:12px 14px; border-radius:14px; max-width:80%; line-height:1.35;
+  box-shadow:0 1px 0 rgba(0,0,0,.3);
+}
+.msg.assistant .bubble{background:#18243f; border:1px solid #26365c}
+.msg.user .bubble{background:#0f2e4c; border:1px solid #204b7e}
+.msg .role{font-size:12px; color:var(--muted); width:84px; flex:0 0 84px}
+.msg .content{white-space:pre-wrap}
+#inputForm{display:flex; gap:8px}
+#userInput{
+  flex:1; padding:12px 14px; border-radius:12px; border:1px solid #203054;
+  background:#0d1830; color:var(--text)
+}
+button{
+  padding:12px 16px; border-radius:12px; border:1px solid #2a3e6b; background:#17305b; color:#fff; cursor:pointer
+}
+button:hover{filter:brightness(1.1)}
+.badge{display:inline-block; padding:2px 8px; border-radius:999px; font-size:12px; background:#11213c; border:1px solid #2a3e6b; color:#b7c6f5}
+.table{width:100%; border-collapse:collapse; margin-top:6px}
+.table th,.table td{border:1px solid #2a3e6b; padding:6px 8px; text-align:center}
+hr{border:none; border-top:1px dashed #2a3e6b; margin:10px 0}
+kbd{background:#243660; padding:2px 6px; border-radius:6px; border:1px solid #39528d}
+footer{padding:10px 16px; border-top:1px solid #1f2b46; color:var(--muted)}

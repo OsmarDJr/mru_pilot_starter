@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MRU – Assistente de Estudos Práticos (piloto)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MRU – Assistente de Estudos Práticos</h1>
+    <p class="subtitle">Protótipo conversacional – experimente como estudante</p>
+  </header>
+
+  <main id="app">
+    <section id="chat" aria-live="polite"></section>
+
+    <form id="inputForm" autocomplete="off">
+      <input id="userInput" type="text" placeholder="Digite sua resposta e pressione Enter…" autofocus />
+      <button type="submit">Enviar</button>
+    </form>
+  </main>
+
+  <footer>
+    <small>v1.0 • Exporta JSON dos resultados • Pronto para publicar no Vercel/GitHub Pages</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
